@@ -1,0 +1,24 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 Vorssaint
+
+"settings" = "Settings…";
+"quit" = "Quit Keyboard Mapper";
+"permission" = "Accessibility permission is required to remap keys.";
+"grant" = "Open Accessibility Settings…";
+"missing" = "Application not found yet. Its mappings will apply when it runs.";
+"automaticPath" = "Exceed’s path follows the current user and cached client version automatically.";
+"reveal" = "Show in Finder";
+"restore" = "Add Missing Presets";
+"refresh" = "Refresh Applications";
+"invalidApp" = "Choose a valid application with a bundle identifier.";
+"general" = "General";
+"showMenuBarIcon" = "Show menu bar icon";
+"hiddenIconHint" = "Runs in the background without a Dock icon. When the menu bar icon is hidden, reopen settings from Applications or Spotlight.";
+"runInBackground" = "Run in Background";
+"launchAtLogin" = "Launch at login";
+"loginApproval" = "Allow Keyboard Mapper in macOS Login Items to finish enabling launch at login.";
+"loginSettings" = "Open Login Items…";
+"loginInstall" = "Move the app to Applications before enabling launch at login.";
+"leftControl" = "Left Control";
+"leftCommand" = "Left Command";
+"fnHint" = "Fn is a source key only. If macOS remaps Fn to Command, use a Command rule. To use Fn directly, restore Fn in Modifier Keys and set “Press 🌐 key to” to “Do Nothing”. Control and Command outputs always use the left key.";

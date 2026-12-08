@@ -1,0 +1,24 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 Vorssaint
+
+"settings" = "Nastavenia…";
+"quit" = "Ukončiť Keyboard Mapper";
+"permission" = "Na premapovanie klávesov je potrebné povolenie Prístupnosti.";
+"grant" = "Otvoriť nastavenia Prístupnosti…";
+"missing" = "Aplikácia zatiaľ nenájdená. Jej pravidlá sa použijú po spustení.";
+"automaticPath" = "Cesta Exceed sa automaticky prispôsobí aktuálnemu používateľovi a verzii klienta vo vyrovnávacej pamäti.";
+"reveal" = "Zobraziť vo Finderi";
+"restore" = "Doplniť chýbajúce predvoľby";
+"refresh" = "Obnoviť cesty aplikácií";
+"invalidApp" = "Vyberte platnú aplikáciu s identifikátorom balíka.";
+"general" = "Všeobecné";
+"showMenuBarIcon" = "Zobraziť ikonu v lište";
+"hiddenIconHint" = "Beží na pozadí bez ikony v Docku. Ak je ikona v lište skrytá, otvorte nastavenia z priečinka Aplikácie alebo cez Spotlight.";
+"runInBackground" = "Spustiť na pozadí";
+"launchAtLogin" = "Spustiť pri prihlásení";
+"loginApproval" = "Povoľte Keyboard Mapper v položkách prihlásenia macOS.";
+"loginSettings" = "Otvoriť položky prihlásenia…";
+"loginInstall" = "Pred zapnutím automatického spustenia presuňte aplikáciu do priečinka Aplikácie.";
+"leftControl" = "Ľavý Control";
+"leftCommand" = "Ľavý Command";
+"fnHint" = "Fn môže byť iba zdrojový kláves. Ak macOS mení Fn na Command, použite pravidlo Command. Pre priame Fn obnovte Fn v modifikačných klávesoch a akciu 🌐 nastavte na „Nerobiť nič“. Control a Command sa vždy vysielajú ako ľavé klávesy.";

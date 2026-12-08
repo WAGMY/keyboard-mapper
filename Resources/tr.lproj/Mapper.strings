@@ -1,0 +1,24 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 Vorssaint
+
+"settings" = "Ayarlar…";
+"quit" = "Keyboard Mapper’dan Çık";
+"permission" = "Tuşları yeniden eşlemek için Erişilebilirlik izni gereklidir.";
+"grant" = "Erişilebilirlik Ayarlarını Aç…";
+"missing" = "Uygulama henüz bulunamadı. Başlatıldığında kuralları uygulanır.";
+"automaticPath" = "Exceed yolu geçerli kullanıcıya ve önbellekteki istemci sürümüne göre otomatik güncellenir.";
+"reveal" = "Finder’da Göster";
+"restore" = "Eksik Ön Ayarları Ekle";
+"refresh" = "Uygulama Yollarını Yenile";
+"invalidApp" = "Paket kimliği olan geçerli bir uygulama seçin.";
+"general" = "Genel";
+"showMenuBarIcon" = "Menü çubuğu simgesini göster";
+"hiddenIconHint" = "Dock simgesi olmadan arka planda çalışır. Menü çubuğu simgesi gizliyken ayarları Uygulamalar’dan veya Spotlight’tan yeniden açın.";
+"runInBackground" = "Arka Planda Çalıştır";
+"launchAtLogin" = "Oturum açıldığında başlat";
+"loginApproval" = "macOS Giriş Öğeleri’nde Keyboard Mapper’a izin verin.";
+"loginSettings" = "Giriş Öğelerini Aç…";
+"loginInstall" = "Otomatik başlatmayı açmadan önce uygulamayı Uygulamalar klasörüne taşıyın.";
+"leftControl" = "Sol Control";
+"leftCommand" = "Sol Command";
+"fnHint" = "Fn yalnızca kaynak tuş olabilir. macOS Fn’i Command olarak değiştiriyorsa Command kuralı kullanın. Fn’i doğrudan kullanmak için değiştirici tuşlarda Fn’i geri yükleyip 🌐 eylemini «Hiçbir Şey Yapma» olarak ayarlayın. Control ve Command çıktıları daima sol tuştur.";

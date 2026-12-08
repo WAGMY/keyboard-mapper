@@ -1,0 +1,17 @@
+# Local build and editor state
+build/
+.build/
+.swiftpm/
+.DS_Store
+xcuserdata/
+
+# Signing keys and local credentials never belong in the repository.
+*.p12
+*.pem
+*.cer
+*.p8
+*.key
+*.mobileprovision
+*.keychain-db
+.env
+.env.*

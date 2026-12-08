@@ -1,0 +1,24 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 Vorssaint
+
+"settings" = "Réglages…";
+"quit" = "Quitter Keyboard Mapper";
+"permission" = "L’autorisation Accessibilité est nécessaire pour réaffecter les touches.";
+"grant" = "Ouvrir les réglages Accessibilité…";
+"missing" = "Application introuvable pour le moment. Ses règles s’appliqueront à son lancement.";
+"automaticPath" = "Le chemin d’Exceed suit automatiquement l’utilisateur actuel et la version du client en cache.";
+"reveal" = "Afficher dans le Finder";
+"restore" = "Ajouter les préréglages manquants";
+"refresh" = "Actualiser les chemins";
+"invalidApp" = "Choisissez une application valide avec un identifiant de bundle.";
+"general" = "Général";
+"showMenuBarIcon" = "Afficher l’icône dans la barre des menus";
+"hiddenIconHint" = "Fonctionne en arrière-plan sans icône dans le Dock. Si l’icône de la barre des menus est masquée, rouvrez les réglages depuis Applications ou Spotlight.";
+"runInBackground" = "Exécuter en arrière-plan";
+"launchAtLogin" = "Ouvrir à la connexion";
+"loginApproval" = "Autorisez Keyboard Mapper dans les éléments d’ouverture de macOS.";
+"loginSettings" = "Ouvrir les éléments d’ouverture…";
+"loginInstall" = "Déplacez l’app dans Applications avant d’activer l’ouverture à la connexion.";
+"leftControl" = "Control gauche";
+"leftCommand" = "Command gauche";
+"fnHint" = "Fn est uniquement une touche source. Si macOS transforme Fn en Command, utilisez une règle Command. Pour Fn directement, rétablissez Fn dans les touches de modification et réglez l’action de 🌐 sur « Ne rien faire ». Control et Command sont toujours émis à gauche.";

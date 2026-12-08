@@ -1,0 +1,24 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 Vorssaint
+
+"settings" = "设置…";
+"quit" = "退出应用键盘映射";
+"permission" = "需要辅助功能权限才能映射按键。";
+"grant" = "打开辅助功能设置…";
+"missing" = "暂未找到应用。应用启动后仍会按规则匹配。";
+"automaticPath" = "Exceed 路径随当前用户和缓存中的客户端版本自动更新。";
+"reveal" = "在 Finder 中显示";
+"restore" = "补充内置应用";
+"refresh" = "刷新应用路径";
+"invalidApp" = "请选择带有应用标识的有效应用。";
+"general" = "通用";
+"showMenuBarIcon" = "显示菜单栏图标";
+"hiddenIconHint" = "应用在后台运行，不显示 Dock 图标；隐藏菜单栏图标后，可从应用程序目录或 Spotlight 重新打开设置。";
+"runInBackground" = "后台运行";
+"launchAtLogin" = "开机自启";
+"loginApproval" = "请在 macOS 登录项中允许 Keyboard Mapper，完成自启设置。";
+"loginSettings" = "打开登录项设置…";
+"loginInstall" = "请先将应用移到应用程序目录，再开启自启。";
+"leftControl" = "左 Control";
+"leftCommand" = "左 Command";
+"fnHint" = "Fn 仅作为原按键。若系统已把 Fn 改为 Command，请使用 Command 规则。要直接使用 Fn 规则，请先恢复系统修饰键里的 Fn，并将“按下 🌐 键”设为“不执行任何操作”。Control 和 Command 的映射输出均为左侧。";

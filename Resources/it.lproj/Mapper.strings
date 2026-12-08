@@ -1,0 +1,24 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 Vorssaint
+
+"settings" = "Impostazioni…";
+"quit" = "Esci da Keyboard Mapper";
+"permission" = "È necessaria l’autorizzazione Accessibilità per rimappare i tasti.";
+"grant" = "Apri impostazioni Accessibilità…";
+"missing" = "App non ancora trovata. Le regole verranno applicate al suo avvio.";
+"automaticPath" = "Il percorso di Exceed segue automaticamente l’utente attuale e la versione del client nella cache.";
+"reveal" = "Mostra nel Finder";
+"restore" = "Aggiungi predefiniti mancanti";
+"refresh" = "Aggiorna percorsi";
+"invalidApp" = "Scegli un’app valida con un identificatore bundle.";
+"general" = "Generali";
+"showMenuBarIcon" = "Mostra icona nella barra dei menu";
+"hiddenIconHint" = "Funziona in background senza icona nel Dock. Se l’icona nella barra dei menu è nascosta, riapri le impostazioni da Applicazioni o Spotlight.";
+"runInBackground" = "Esegui in background";
+"launchAtLogin" = "Apri al login";
+"loginApproval" = "Consenti Keyboard Mapper negli elementi login di macOS.";
+"loginSettings" = "Apri elementi login…";
+"loginInstall" = "Sposta l’app in Applicazioni prima di attivare l’avvio automatico.";
+"leftControl" = "Control sinistro";
+"leftCommand" = "Command sinistro";
+"fnHint" = "Fn è solo un tasto sorgente. Se macOS converte Fn in Command, usa una regola Command. Per Fn diretto, ripristina Fn nei tasti modificatori e imposta 🌐 su «Non eseguire alcuna azione». Control e Command vengono sempre emessi a sinistra.";

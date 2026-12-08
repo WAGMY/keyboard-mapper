@@ -1,0 +1,24 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 Vorssaint
+
+"settings" = "Ajustes…";
+"quit" = "Salir de Keyboard Mapper";
+"permission" = "Se necesita permiso de Accesibilidad para reasignar teclas.";
+"grant" = "Abrir ajustes de Accesibilidad…";
+"missing" = "Aplicación aún no encontrada. Sus reglas se aplicarán al iniciarla.";
+"automaticPath" = "La ruta de Exceed se adapta al usuario actual y a la versión del cliente en caché.";
+"reveal" = "Mostrar en Finder";
+"restore" = "Añadir ajustes predefinidos faltantes";
+"refresh" = "Actualizar rutas";
+"invalidApp" = "Elige una aplicación válida con un identificador de paquete.";
+"general" = "General";
+"showMenuBarIcon" = "Mostrar icono en la barra de menús";
+"hiddenIconHint" = "Funciona en segundo plano sin icono en el Dock. Si ocultas el icono de la barra de menús, abre los ajustes desde Aplicaciones o Spotlight.";
+"runInBackground" = "Ejecutar en segundo plano";
+"launchAtLogin" = "Abrir al iniciar sesión";
+"loginApproval" = "Permite Keyboard Mapper en los ítems de inicio de macOS.";
+"loginSettings" = "Abrir ítems de inicio…";
+"loginInstall" = "Mueve la app a Aplicaciones antes de activar el inicio automático.";
+"leftControl" = "Control izquierdo";
+"leftCommand" = "Command izquierdo";
+"fnHint" = "Fn solo se usa como origen. Si macOS convierte Fn en Command, usa una regla Command. Para usar Fn directamente, restáuralo en Teclas de modificación y configura 🌐 como «No hacer nada». Control y Command siempre se emiten como teclas izquierdas.";

@@ -1,0 +1,24 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 Vorssaint
+
+"settings" = "설정…";
+"quit" = "Keyboard Mapper 종료";
+"permission" = "키 매핑에는 손쉬운 사용 권한이 필요합니다.";
+"grant" = "손쉬운 사용 설정 열기…";
+"missing" = "앱을 아직 찾지 못했습니다. 실행하면 규칙이 적용됩니다.";
+"automaticPath" = "Exceed 경로는 현재 사용자와 캐시된 클라이언트 버전에 맞춰 자동으로 갱신됩니다.";
+"reveal" = "Finder에서 보기";
+"restore" = "누락된 기본 앱 추가";
+"refresh" = "앱 경로 새로 고침";
+"invalidApp" = "번들 식별자가 있는 올바른 앱을 선택하세요.";
+"general" = "일반";
+"showMenuBarIcon" = "메뉴 막대 아이콘 표시";
+"hiddenIconHint" = "Dock 아이콘 없이 백그라운드에서 실행합니다. 메뉴 막대 아이콘을 숨긴 경우 응용 프로그램 폴더나 Spotlight에서 설정을 다시 열 수 있습니다.";
+"runInBackground" = "백그라운드 실행";
+"launchAtLogin" = "로그인 시 실행";
+"loginApproval" = "macOS 로그인 항목에서 Keyboard Mapper를 허용하세요.";
+"loginSettings" = "로그인 항목 열기…";
+"loginInstall" = "자동 실행을 켜기 전에 앱을 응용 프로그램 폴더로 이동하세요.";
+"leftControl" = "왼쪽 Control";
+"leftCommand" = "왼쪽 Command";
+"fnHint" = "Fn은 원래 키로만 사용할 수 있습니다. macOS에서 Fn을 Command로 바꿨다면 Command 규칙을 사용하세요. Fn을 직접 쓰려면 보조 키 설정에서 Fn을 복원하고 ‘🌐 키를 눌러’를 ‘동작 없음’으로 설정하세요. Control과 Command는 항상 왼쪽 키로 출력됩니다.";

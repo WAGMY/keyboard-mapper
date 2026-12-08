@@ -1,0 +1,24 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 Vorssaint
+
+"settings" = "設定…";
+"quit" = "Keyboard Mapper を終了";
+"permission" = "キーの割り当てにはアクセシビリティ権限が必要です。";
+"grant" = "アクセシビリティ設定を開く…";
+"missing" = "アプリが見つかりません。起動時には設定が適用されます。";
+"automaticPath" = "Exceed のパスは現在のユーザーとキャッシュ内のクライアントバージョンに合わせて自動更新されます。";
+"reveal" = "Finder で表示";
+"restore" = "不足している標準アプリを追加";
+"refresh" = "アプリのパスを更新";
+"invalidApp" = "バンドル識別子を持つ有効なアプリを選択してください。";
+"general" = "一般";
+"showMenuBarIcon" = "メニューバーにアイコンを表示";
+"hiddenIconHint" = "Dock アイコンなしでバックグラウンド実行します。メニューバーのアイコンを隠した場合は、アプリケーションフォルダまたは Spotlight から設定を開けます。";
+"runInBackground" = "バックグラウンドで実行";
+"launchAtLogin" = "ログイン時に起動";
+"loginApproval" = "macOS のログイン項目で Keyboard Mapper を許可してください。";
+"loginSettings" = "ログイン項目を開く…";
+"loginInstall" = "自動起動を有効にする前にアプリをアプリケーションフォルダへ移動してください。";
+"leftControl" = "左 Control";
+"leftCommand" = "左 Command";
+"fnHint" = "Fn は入力元専用です。macOS で Fn を Command に変更している場合は Command のルールを使ってください。Fn を直接使うには修飾キー設定で Fn に戻し、「🌐キーを押して」を「何もしない」に設定します。Control と Command の出力は常に左側です。";

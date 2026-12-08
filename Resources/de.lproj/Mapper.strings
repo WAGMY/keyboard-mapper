@@ -1,0 +1,24 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 Vorssaint
+
+"settings" = "Einstellungen…";
+"quit" = "Keyboard Mapper beenden";
+"permission" = "Zum Umbelegen der Tasten ist die Bedienungshilfen-Berechtigung erforderlich.";
+"grant" = "Bedienungshilfen öffnen…";
+"missing" = "App noch nicht gefunden. Beim Start gelten ihre Regeln.";
+"automaticPath" = "Der Exceed-Pfad folgt automatisch dem aktuellen Benutzer und der zwischengespeicherten Client-Version.";
+"reveal" = "Im Finder zeigen";
+"restore" = "Fehlende Vorgaben ergänzen";
+"refresh" = "App-Pfade aktualisieren";
+"invalidApp" = "Wähle eine gültige App mit einer Bundle-ID.";
+"general" = "Allgemein";
+"showMenuBarIcon" = "Menüleistensymbol anzeigen";
+"hiddenIconHint" = "Läuft ohne Dock-Symbol im Hintergrund. Wenn das Menüleistensymbol ausgeblendet ist, öffne die Einstellungen über Programme oder Spotlight.";
+"runInBackground" = "Im Hintergrund ausführen";
+"launchAtLogin" = "Bei Anmeldung starten";
+"loginApproval" = "Erlaube Keyboard Mapper in den macOS-Anmeldeobjekten.";
+"loginSettings" = "Anmeldeobjekte öffnen…";
+"loginInstall" = "Verschiebe die App vor dem Aktivieren des Autostarts nach Programme.";
+"leftControl" = "Linke Control";
+"leftCommand" = "Linke Command";
+"fnHint" = "Fn ist nur als Quelle verfügbar. Wenn macOS Fn auf Command umlegt, verwende eine Command-Regel. Für direktes Fn stelle Fn unter Sondertasten wieder her und wähle für die 🌐-Taste „Keine Aktion“. Control und Command werden immer links ausgegeben.";
