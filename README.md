@@ -2,7 +2,7 @@
 
 <img src="Resources/AppIcon.png" width="96" alt="Keyboard Mapper 图标">
 
-从 Vorssaint 拆出的独立 macOS 后台应用，不显示 Dock 图标。仅在指定应用位于前台时应用映射；点击“后台运行”或关闭设置窗口后，映射继续生效，退出应用才会停止。
+Keyboard Mapper 是一款独立的 macOS 应用键盘映射工具，支持为不同应用设置按键映射。应用在后台运行，不显示 Dock 图标。仅在指定应用位于前台时应用映射；点击“后台运行”或关闭设置窗口后，映射继续生效，退出应用才会停止。
 
 ## 下载与安装
 
@@ -28,7 +28,7 @@ shasum -a 256 -c SHA256SUMS
 | Exceed TurboX Client | `com.OpenText.Exceed-TurboX-Client` | 当前用户的 `~/.etxc-webcache/`，自动发现客户端版本 |
 | 七星阵云电脑 | `com.aliyun.wuying.viewer` | `/Applications/七星阵.app/Contents/Frameworks/QXZ Core Services.app/Contents/MacOS/stream_viewer.app` |
 
-Exceed 的主目录来自 `FileManager.default.homeDirectoryForCurrentUser`，不保存固定用户名或版本。优先显示正在运行的客户端，否则选择缓存中版本最高的客户端。路径只用于显示和定位，实际映射按 bundle ID 匹配，软件移动、升级或尚未下载均不会改变规则。独立版对所有应用的 Control、Command 映射输出统一使用左键，未配置规则的实体键保持原样。
+Exceed 的主目录来自 `FileManager.default.homeDirectoryForCurrentUser`，不保存固定用户名或版本。优先显示正在运行的客户端，否则选择缓存中版本最高的客户端。路径只用于显示和定位，实际映射按 bundle ID 匹配，软件移动、升级或尚未下载均不会改变规则。Keyboard Mapper 对所有应用的 Control、Command 映射输出统一使用左键，未配置规则的实体键保持原样。
 
 Fn 仅支持作为来源，不能作为输出。通过 key code 63 的修饰键事件识别实体 Fn，避免将方向键和 F1 等按键自带的功能键标记误认为 Fn。如果系统已将 Fn 设为 Command，收到的是 Command 事件，仍按 Command 规则转换。要直接使用 Fn 规则，请在 macOS 修饰键设置中恢复 Fn，并将「按下 🌐 键」设为「不执行任何操作」。应用不会替用户修改系统键盘设置。
 
@@ -44,7 +44,7 @@ Fn 仅支持作为来源，不能作为输出。通过 key code 63 的修饰键�
 open -a 'Keyboard Mapper' --args --background
 ```
 
-自启使用 macOS 的登录项机制；系统要求批准时，界面会提供“登录项”设置入口。独立版不检查或修改 Vorssaint 的映射设置。
+自启使用 macOS 的登录项机制；系统要求批准时，界面会提供“登录项”设置入口。
 
 ## 首次打开被 macOS 拦截
 
@@ -95,14 +95,14 @@ cd keyboard-mapper
 ./build.sh
 ```
 
-构建脚本不依赖父目录或 Vorssaint 仓库，会生成 `build/Keyboard Mapper.app`、`build/KeyboardMapper-版本-架构.zip` 和 `build/SHA256SUMS`，并执行应用自检及压缩包校验。
+构建脚本会生成 `build/Keyboard Mapper.app`、`build/KeyboardMapper-版本-架构.zip` 和 `build/SHA256SUMS`，并执行应用自检及压缩包校验。
 
-本地构建会沿用已安装的 `Vorssaint Utils Signing` 身份以保持已有权限，没有该身份时使用临时签名。也可通过 `MAPPER_SIGNING_IDENTITY` 指定自己已配置的代码签名身份；稳定身份有助于保留更新前的辅助功能授权。本地签名不等于 Developer ID 公证发布，脚本不会自动上传应用进行公证。
+构建脚本会尝试复用预配置的本地签名身份，未找到时使用临时签名。也可通过 `MAPPER_SIGNING_IDENTITY` 指定自己已配置的代码签名身份；稳定身份有助于保留更新前的辅助功能授权。本地签名不等于 Developer ID 公证发布，脚本不会自动上传应用进行公证。
 
 ## 维护
 
 映射引擎、EventTap、SecureInputWatch、SessionActivity 和 15 种语言的映射文案位于 `Sources/Engine/`。其余源文件负责独立应用的生命周期、偏好设置、应用查找和界面。`Tests/MapperTests.swift` 覆盖预设迁移、不同用户名与版本的路径发现、Fn 识别、左侧修饰键输出及释放清理。
 
-独立偏好设置域为 `com.vorssaint.keyboard-mapper`。需要备份时可使用 `defaults export com.vorssaint.keyboard-mapper keyboard-mapper.plist`；退出应用后用 `defaults import` 恢复。两条内置规则不携带机器特定的绝对路径；手动添加的主目录内应用保存为 `~/…`。
+应用的偏好设置独立保存。两款内置应用不携带机器特定的绝对路径；手动添加的主目录内应用保存为 `~/…`。
 
-本项目基于 [Vorssaint](https://github.com/vorssaint/vorssaint-utils)，遵循 **GPL-3.0-or-later**。版权与来源说明见 [NOTICE.md](NOTICE.md)，完整许可证见 [LICENSE](LICENSE)。
+本项目遵循 **GPL-3.0-or-later**。版权与来源说明见 [NOTICE.md](NOTICE.md)，完整许可证见 [LICENSE](LICENSE)。
