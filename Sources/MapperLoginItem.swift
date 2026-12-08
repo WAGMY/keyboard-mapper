@@ -12,7 +12,7 @@ final class MapperLoginItem: ObservableObject {
     @Published private(set) var needsApproval = false
     @Published private(set) var isBusy = false
     @Published private(set) var error: String?
-    private let queue = DispatchQueue(label: "com.vorssaint.keyboard-mapper.login", qos: .userInitiated)
+    private let queue = DispatchQueue(label: "KeyboardMapper.login", qos: .userInitiated)
 
     func refresh() {
         guard !isBusy else { return }

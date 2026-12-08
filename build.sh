@@ -42,7 +42,7 @@ swiftc -O -whole-module-optimization -target "$TARGET" -sdk "$SDK" "${SDK_COMPAT
     "${SOURCES[@]}" -o "$APP/Contents/MacOS/KeyboardMapper"
 cp Resources/Info.plist "$APP/Contents/Info.plist"
 cp -R Resources/*.lproj "$APP/Contents/Resources/"
-cp LICENSE "$APP/Contents/Resources/LICENSE"
+cp LICENSE NOTICE.md "$APP/Contents/Resources/"
 mkdir -p "$STAGE/AppIcon.iconset"
 for size in 16 32 128 256 512; do
     sips -z "$size" "$size" Resources/AppIcon.png \

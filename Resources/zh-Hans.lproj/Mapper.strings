@@ -2,7 +2,7 @@
 // Copyright (C) 2026 Vorssaint
 
 "settings" = "设置…";
-"quit" = "退出应用键盘映射";
+"quit" = "退出 Keyboard Mapper";
 "permission" = "需要辅助功能权限才能映射按键。";
 "grant" = "打开辅助功能设置…";
 "missing" = "暂未找到应用。应用启动后仍会按规则匹配。";

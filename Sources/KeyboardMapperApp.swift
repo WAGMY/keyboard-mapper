@@ -21,7 +21,7 @@ struct KeyboardMapperApp: App {
     }
 
     var body: some Scene {
-        Window(MapperText.mapping.title, id: "settings") {
+        Window("Keyboard Mapper", id: "settings") {
             MappingSettings(model: .shared, service: MappingModel.shared.service)
                 .onAppear { MapperDelegate.prepareSettingsWindow() }
         }

@@ -2,7 +2,7 @@
 // Copyright (C) 2026 Vorssaint
 
 "settings" = "設定…";
-"quit" = "結束應用程式鍵盤映射";
+"quit" = "結束 Keyboard Mapper";
 "permission" = "需要輔助使用權限才能映射按鍵。";
 "grant" = "開啟輔助使用設定…";
 "missing" = "尚未找到應用程式。啟動後仍會依規則匹配。";

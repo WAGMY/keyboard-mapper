@@ -6,7 +6,7 @@ import Carbon.HIToolbox
 import Combine
 
 /// Main-run-loop event filter. No system-wide HID mapping is installed, so
-/// quitting Vorssaint also removes every mapping without a recovery helper.
+/// quitting Keyboard Mapper also removes every mapping without a recovery helper.
 final class AppKeyboardMappingService: ObservableObject {
     private let defaults: UserDefaults
     private let profilesKey: String

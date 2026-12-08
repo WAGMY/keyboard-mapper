@@ -49,7 +49,7 @@ enum MapperTests {
         expect(locator.resolve("org.example.custom", savedPath: "~/Custom.app")?.path == custom.path, "resolve custom portable application")
         expect(locator.resolve("org.example.wrong", savedPath: custom.path) == nil, "wrong bundle identity is rejected")
 
-        let suite = "com.vorssaint.keyboard-mapper.tests.\(UUID().uuidString)"
+        let suite = "KeyboardMapper.tests.\(UUID().uuidString)"
         let defaults = UserDefaults(suiteName: suite)!
         defer { defaults.removePersistentDomain(forName: suite) }
         MappingDefaults.register(in: defaults)
